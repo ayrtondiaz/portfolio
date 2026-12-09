@@ -408,6 +408,36 @@ dialog button:hover{border-color:var(--c1)}
       </div>
     </article>
 
+    <!-- Nexus ops -->
+    <article class="project reveal">
+      <div class="shots">
+        <div class="term">
+          <div class="bar frame-bar" style="display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-bottom:1px solid #1e293b"><i style="width:9px;height:9px;border-radius:50%;background:#334155"></i><i style="width:9px;height:9px;border-radius:50%;background:#334155"></i><i style="width:9px;height:9px;border-radius:50%;background:#334155"></i><small style="margin-left:10px;color:#64748b">nexus — ci · deploy · backups</small></div>
+<pre><span class="c"># pull request → GitHub Actions</span>
+<span class="g">✓</span> commercia-api  npm ci · prisma generate · test · build
+<span class="b">  117 suites · 3453 tests passed</span>
+<span class="g">✓</span> commercia-web  npm ci · test · build
+<span class="y">→</span> merge a main → deploy en VPS Linux con Dokploy
+
+<span class="c"># backups programables por cron desde el panel</span>
+<span class="g">✓</span> pg_dump -Fc → volumen /app/backups
+<span class="c"># restauración desde el panel</span>
+<span class="g">✓</span> valida el archivo → snapshot previo → pg_restore</pre>
+        </div>
+      </div>
+      <div class="info">
+        <div class="top"><span class="badge live">En producción</span><span class="badge">2026 · Operación</span></div>
+        <h3>Nexus — Infraestructura y operación</h3>
+        <p class="role">CI/CD, contenedores y backups del e-commerce en producción · Stark Soft &amp; IA</p>
+        <ul>
+          <li>Pipeline de CI en GitHub Actions: en cada pull request y push a main compila y corre los tests de la API (3.453) y de la web, con permisos mínimos y cancelación de corridas obsoletas.</li>
+          <li>Imagen Docker multi-stage (Node 20 sobre Alpine fijada) que aplica las migraciones de la base al arrancar; deploy continuo en un VPS Linux con Dokploy al mergear a main.</li>
+          <li>Backups de PostgreSQL con pg_dump, programables por cron y con retención configurable; restauración con pg_restore desde el panel, con validación del archivo y snapshot automático previo.</li>
+        </ul>
+        <div class="chips"><span>GitHub Actions</span><span>Docker</span><span>Dokploy</span><span>Linux</span><span>PostgreSQL</span><span>pg_dump</span><span>Cron</span></div>
+      </div>
+    </article>
+
     <!-- CPCE -->
     <article class="project reveal">
       <div class="shots">
@@ -732,7 +762,7 @@ dialog button:hover{border-color:var(--c1)}
       <div><h5>Backend &amp; datos</h5><div class="chips"><span>NestJS</span><span>Node</span><span>PostgreSQL</span><span>MongoDB</span><span>Prisma</span><span>Drizzle</span><span>Odoo 19</span></div></div>
       <div><h5>IA &amp; automatización</h5><div class="chips"><span>Claude Code</span><span>MCP</span><span>Playwright</span><span>n8n</span><span>Python</span></div></div>
       <div><h5>Data analytics</h5><div class="chips"><span>Power BI</span><span>DAX</span><span>Pandas</span><span>ETL</span><span>DuckDB</span><span>Series temporales</span></div></div>
-      <div><h5>DevOps &amp; sistemas</h5><div class="chips"><span>Linux</span><span>Docker</span><span>Git</span><span>GitHub</span><span>Pull requests</span><span>Releases</span><span>Backups PostgreSQL</span><span>MikroTik</span><span>Vercel</span><span>Dokploy</span><span>Caddy</span></div></div>
+      <div><h5>DevOps &amp; sistemas</h5><div class="chips"><span>Linux</span><span>Docker</span><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Pull requests</span><span>Releases</span><span>Backups PostgreSQL</span><span>MikroTik</span><span>Vercel</span><span>Dokploy</span><span>Caddy</span></div></div>
       <div><h5>Diseño &amp; gestión</h5><div class="chips"><span>Photoshop</span><span>Illustrator</span><span>Scrum</span><span>Jira</span></div></div>
     </div>
   </section>
